@@ -33,9 +33,9 @@ section>div{min-width:0}
 <section aria-labelledby="doublecheck"><div>
 <small>02 &nbsp; / &nbsp; CHESSBOARD RECOGNITION</small>
 <h2 id="doublecheck">DoubleCheck</h2>
-<p>I built an OpenCV and TensorFlow pipeline that reads the pieces on a chessboard. A single wrong square changes the position, so we measured accuracy both per square and across entire boards.</p>
-<p>I also built command-line tools that let AI agents inspect square crops before inference and compare model accuracy and speed. On real photos with automatic corner detection, the combined model read 56.50% of squares correctly and recovered no complete boards out of 306.</p>
-<div class="textlinks"><a href="https://github.com/Dazzlepuff/DoubleCheck">DoubleCheck on GitHub</a><a href="https://github.com/Dazzlepuff/DoubleCheck/blob/main/docs/debug/board-corners/README.md">Corner detection examples</a></div>
+<p>Can a model trained on rendered chessboards read a real chess set? We tested two neural network designs on synthetic images and smartphone photos to see where a more diverse training set could help.</p>
+<p>I built the OpenCV and TensorFlow pipeline and command-line tools to inspect square crops and compare model speed and accuracy. The photo tests showed why future training data should include different chess sets, lighting conditions and camera angles.</p>
+<div class="textlinks"><a href="https://github.com/Dazzlepuff/DoubleCheck#what-the-model-got-right">Full results on GitHub</a><a href="https://github.com/Dazzlepuff/DoubleCheck/blob/main/docs/debug/board-corners/README.md">Corner detection examples</a></div>
 </div><figure class="results"><small>SYNTHETIC IMAGES · LABELED CORNERS</small>
 <div class="result"><div>Correct squares <strong>97.93%</strong></div><div class="track" aria-hidden="true"><span style="width:97.93%"></span></div></div>
 <div class="result"><div>Exact boards <strong>46.36%</strong></div><div class="track" aria-hidden="true"><span style="width:46.36%"></span></div></div>
