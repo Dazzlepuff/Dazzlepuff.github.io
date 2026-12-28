@@ -1,17 +1,49 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Owen Chilson · Security &amp; software engineering</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Owen N. Chilson · Cybersecurity &amp; Software Engineering</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#172f2e;font:17px/1.55 system-ui,sans-serif}main{max-width:1170px;margin:auto;padding:0 5%}a{color:#105f53;text-underline-offset:5px}nav,footer{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;padding:26px 0;border-bottom:1px solid #aabbb4}nav a,footer a{font-size:15px;margin-right:15px}nav b{letter-spacing:-.02em}header{padding:clamp(45px,7vw,84px) 0 42px}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.05;margin:0;letter-spacing:-.05em}h1{font-size:clamp(52px,8.5vw,104px)}header p{max-width:710px;color:#324e4e;font-size:clamp(17px,2vw,21px)}section{display:grid;grid-template-columns:40% 1fr;align-items:center;gap:6%;padding:44px 0;border-top:1px solid #aabbb4}h2{font-size:clamp(44px,5.6vw,65px);margin:15px 0}small{color:#21675a;font:13px/1.45 monospace;letter-spacing:.05em}figure{margin:0}img{width:100%;display:block;border:1px solid #c7d8d4;border-radius:8px}figcaption{margin-top:7px;color:#46635e;font-size:13px}.textlinks{display:flex;flex-wrap:wrap;gap:16px;font-size:15px}.source{background:#113b37;border-radius:8px;padding:30px;color:white}.source a{display:flex;justify-content:space-between;color:#e0f7e5;padding:17px 0;text-decoration:none;border-bottom:1px solid #51746e}.source a:hover{text-decoration:underline}.source small{color:#9edbc6}footer{border-top:1px solid #aabbb4;border-bottom:none;font-size:14px}@media(max-width:760px){section{grid-template-columns:1fr;gap:27px;padding:35px 0}.source{padding:22px}header{padding-bottom:20px}}
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#172f2e;font:17px/1.55 system-ui,sans-serif}main{max-width:1170px;margin:auto;padding:0 5%}a{color:#105f53;text-underline-offset:5px}nav,footer{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;padding:26px 0;border-bottom:1px solid #aabbb4}nav a,footer a{font-size:15px;margin-right:15px}nav b{letter-spacing:-.02em}header{padding:clamp(45px,7vw,84px) 0 42px}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.05;margin:0;letter-spacing:-.05em}h1{font-size:clamp(52px,8.5vw,104px)}header p{max-width:710px;color:#324e4e;font-size:clamp(17px,2vw,21px)}section{display:grid;grid-template-columns:40% 1fr;align-items:center;gap:6%;padding:44px 0;border-top:1px solid #aabbb4}h2{font-size:clamp(44px,5.6vw,65px);margin:15px 0}small{color:#21675a;font:13px/1.45 monospace;letter-spacing:.05em}figure{margin:0}img{width:100%;display:block;border:1px solid #c7d8d4;border-radius:8px}figcaption{margin-top:7px;color:#46635e;font-size:13px}.textlinks{display:flex;flex-wrap:wrap;gap:16px;font-size:15px}footer{border-top:1px solid #aabbb4;border-bottom:none;font-size:14px}@media(max-width:760px){section{grid-template-columns:1fr;gap:27px;padding:35px 0}header{padding-bottom:20px}}
 .more{border-top:1px solid #aabbb4;padding:42px 0 20px}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6%;row-gap:24px;margin:22px 0}.projects h3{font:normal 30px/1.15 Georgia,serif;letter-spacing:-.025em;margin:8px 0 12px}.projects p{color:#324e4e;margin:0}.projects a:hover{color:#172f2e}@media(max-width:760px){.projects{grid-template-columns:1fr}.projects h3{font-size:27px}}
+
+h1,h2{overflow-wrap:anywhere}
+h2{font-size:clamp(42px,5.2vw,61px)}
+section>div{min-width:0}
+.results{background:#113b37;color:#f6f5ef;padding:clamp(20px,3vw,36px);border-radius:8px}
+.results small{color:#b8e9d6}
+.result{margin:22px 0 0}
+.result div{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.result strong{font:normal clamp(29px,3vw,38px) Georgia,serif;font-variant-numeric:tabular-nums}
+.track{margin:9px 0;background:#365955;height:10px;border-radius:3px;overflow:hidden}
+.track span{display:block;height:100%;background:#a9e4c3}
+.result+.result .track span{background:#f3c784}
+.results p{margin:18px 0 0;font-size:15px;color:#e0eee8}
+.more h2{font:13px/1.45 monospace;letter-spacing:.05em;color:#21675a;margin:0}
+@media(max-width:410px){h2{font-size:39px}h1{font-size:48px}}
 </style>
-<main><nav><b>Owen Chilson</b><div><a href="https://github.com/Dazzlepuff">GitHub</a><a href="https://www.linkedin.com/in/owen-chilson-8092a5245/">LinkedIn</a></div></nav>
-<header><small>SECURITY &amp; SOFTWARE ENGINEERING</small><h1>Owen Chilson</h1><p>I build tools for network monitoring and automation. My work draws on field communications in the Minnesota Army National Guard, process automation at the City of St. Cloud and my studies in computer science and cybersecurity.</p></header>
-<section><div><small>01 &nbsp; / &nbsp; NETWORK ANALYTICS</small><h2>Kestrel</h2><p>Which domains are devices on a guest network requesting? I led a three-person team and built the backend that checks known domains first, then uses a classifier when a lookup falls short.</p><p>We kept low-confidence results visible as Unknown. That lets an operator see what the system could classify and where it needs better data.</p><div class="textlinks"><a href="https://github.com/Dazzlepuff/Kestrel">Explore the code</a><a href="https://github.com/Dazzlepuff/Kestrel/blob/main/docs/deployment-validation.md">Lab notes</a></div></div><figure><img src="kestrel-preview.png" alt="Kestrel showing query volume, category shares and eight simulated clients"><figcaption>Team dashboard by Suzuko Theede · Synthetic traffic</figcaption></figure></section>
-<section><div><small>02 &nbsp; / &nbsp; C++17 AND SFML</small><h2>Spotlight</h2><p>I built a board game engine around a hex grid and a command console. The code separates how a tile is addressed, how a move changes the board and how the player sees the result.</p><a href="https://github.com/Dazzlepuff/Spotlight">Explore the code</a></div>
-<div class="source"><small>FOLLOW A MOVE THROUGH THE CODE</small><a href="https://github.com/Dazzlepuff/Spotlight/blob/main/src/CommandConsole.cpp">Read a command </a><a href="https://github.com/Dazzlepuff/Spotlight/blob/main/src/Game.cpp">Update game state </a><a href="https://github.com/Dazzlepuff/Spotlight/blob/main/src/Renderer.cpp">Draw the board </a></div></section>
-<div class="more"><small>MORE PROJECTS</small><div class="projects">
-<article><h3><a href="https://github.com/Dazzlepuff/DoubleCheck">DoubleCheck</a></h3><p>How often does a chessboard reader get all 64 squares right? Compare the OpenCV and TensorFlow pipeline on rendered boards and real photographs.</p></article>
-<article><h3><a href="https://github.com/Dazzlepuff/Encrypted-File-Mirroring">Encrypted File Mirroring</a></h3><p>Trace a file between two machines. The sender records a version in a Solidity registry only after the receiver verifies the file and acknowledges delivery.</p></article>
+<main>
+<nav><b>Owen N. Chilson</b><div><a href="https://github.com/Dazzlepuff">GitHub</a><a href="https://www.linkedin.com/in/owen-chilson-8092a5245/">LinkedIn</a></div></nav>
+<header><small>CYBERSECURITY &amp; SOFTWARE ENGINEERING</small>
+<h1>Owen N. Chilson</h1>
+<p>I build software for network monitoring and computer vision. I study computer science and cybersecurity at St. Cloud State University, with a concentration in AI and machine learning. I’ve also automated Public Works tasks for the City of St. Cloud and supported field communications in the Minnesota Army National Guard.</p></header>
+<section aria-labelledby="kestrel"><div>
+<small>01 &nbsp; / &nbsp; DNS MONITORING AND NETWORK ISOLATION</small>
+<h2 id="kestrel">Kestrel</h2>
+<p>I led a three-person team building a dashboard that shows which domains each device queried. My Python backend checks 247,767 eligible domain records, then uses a PyTorch classifier for unmatched domains. Low-confidence predictions stay marked as unknown.</p>
+<p>Our lab deployment stored 1,411 events. After a restart, I verified that guests could still resolve DNS while pfSense blocked access to Proxmox management. All 34 runtime tests passed locally and in Docker on Ubuntu.</p>
+<div class="textlinks"><a href="https://github.com/Dazzlepuff/Kestrel">Kestrel on GitHub</a><a href="https://github.com/Dazzlepuff/Kestrel/blob/main/docs/deployment-validation.md">Runtime tests</a><a href="https://github.com/Dazzlepuff/Kestrel/blob/main/docs/portable-demo.md">Lab results</a></div>
+</div><figure><img src="kestrel-preview.png" alt="Kestrel dashboard showing DNS query volume and category shares for eight simulated clients"><figcaption>Dashboard by Suzuko Theede · Synthetic traffic</figcaption></figure></section>
+<section aria-labelledby="doublecheck"><div>
+<small>02 &nbsp; / &nbsp; CHESSBOARD RECOGNITION</small>
+<h2 id="doublecheck">DoubleCheck</h2>
+<p>I built an OpenCV and TensorFlow pipeline that reads the pieces on a chessboard. A single wrong square changes the position, so we measured accuracy both per square and across entire boards.</p>
+<p>I also built command-line tools that let AI agents inspect square crops before inference and compare model accuracy and speed. On real photos with automatic corner detection, the combined model read 56.50% of squares correctly and recovered no complete boards out of 306.</p>
+<div class="textlinks"><a href="https://github.com/Dazzlepuff/DoubleCheck">DoubleCheck on GitHub</a><a href="https://github.com/Dazzlepuff/DoubleCheck/blob/main/docs/debug/board-corners/README.md">Corner detection examples</a></div>
+</div><figure class="results"><small>SYNTHETIC IMAGES · LABELED CORNERS</small>
+<div class="result"><div>Correct squares <strong>97.93%</strong></div><div class="track" aria-hidden="true"><span style="width:97.93%"></span></div></div>
+<div class="result"><div>Exact boards <strong>46.36%</strong></div><div class="track" aria-hidden="true"><span style="width:46.36%"></span></div></div>
+<p>The combined model placed every piece correctly on 433 of 934 fully labeled boards.</p></figure></section>
+<div class="more"><h2>MORE PROJECTS</h2><div class="projects">
+<article><h3><a href="https://github.com/Dazzlepuff/Encrypted-File-Mirroring">Kefka · Encrypted file replication</a></h3><p>I built a service that encrypts files in transit and checks each copy against its original SHA-256 hash before recording the version.</p></article>
 <article><h3><a href="https://github.com/Dazzlepuff/Kefka-Live-Data">Kefka Live Data</a></h3><p>Pause Spark while a multiplayer game keeps producing Kafka events, then restart it and watch the dashboard catch up.</p></article>
+<article><h3><a href="https://github.com/Dazzlepuff/Spotlight">Spotlight</a></h3><p>I built a C++17 board game engine with a hex grid and a command console. Follow a move from the <a href="https://github.com/Dazzlepuff/Spotlight/blob/main/src/CommandConsole.cpp">command parser</a> through the <a href="https://github.com/Dazzlepuff/Spotlight/blob/main/src/Game.cpp">game state</a> to the <a href="https://github.com/Dazzlepuff/Spotlight/blob/main/src/Renderer.cpp">SFML renderer</a>.</p></article>
 <article><h3><a href="https://github.com/Dazzlepuff/Machine-Learning-Rock-Paper-Scissors">Adaptive Rock Paper Scissors</a></h3><p>Play against a Markov predictor that learns from recent moves. Compare the browser implementation with the Python model and run their tests.</p></article>
 </div></div>
 <footer>St. Cloud State University<div><a href="https://www.linkedin.com/in/owen-chilson-8092a5245/">Get in touch</a></div></footer></main></html>
